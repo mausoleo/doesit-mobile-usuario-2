@@ -1,0 +1,41 @@
+# Build e Cache
+.gradle/
+build/
+/*/build/
+.kotlin/
+bin/
+gen/
+out/
+
+# IDE - Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Arquivos Locais de Configuração
+local.properties
+secrets.properties
+
+# Logs
+*.log
+
+# Keystores (Arquivos de assinatura - NUNCA suba para o GitHub)
+*.jks
+*.keystore
+*.p12
+
+# Google Services (se estiver usando Firebase, muitas vezes é ignorado)
+# google-services.json
+
+# Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup
+*.bak
+*.swp
